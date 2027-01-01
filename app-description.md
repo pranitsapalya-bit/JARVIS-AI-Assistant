@@ -1,17 +1,20 @@
+# JARVIS Android Assistant
 
-# JARVIS Android AI Assistant
+A Kotlin Android assistant prototype for tablets and phones, with a futuristic interface, tap-to-speak voice input, spoken replies, app shortcuts, web search, and private on-device notes.
 
-An intelligent personal AI assistant for Android tablets.
+## Included now
+- Speech-to-text and text-to-speech
+- Typed command fallback
+- Shortcuts for selected apps and Android Settings
+- Browser-based Google search
+- On-device saved notes and conversation history
+- GitHub Actions debug APK build
 
-## Features
-- Voice activation
-- AI conversations
-- Open Android applications
-- Long-term memory
-- Voice commands
-- Futuristic Iron Man-inspired interface
+## Planned future work
+- Secure connection to a conversational AI service
+- Better multi-turn conversation
+- User-controlled wake-word support
+- Expanded app integrations using Android's supported intents and permissions
+- Optional encrypted backup and sync
 
-## Technology
-- Android
-- Kotlin
-- Android Studio
+This repository currently contains a prototype. Features in the planned list are not implemented yet.
