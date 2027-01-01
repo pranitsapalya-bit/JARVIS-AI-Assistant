@@ -104,7 +104,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             setHintTextColor(Color.LTGRAY)
             setTextColor(white)
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             setPadding(14, 12, 14, 12)
             background = rounded(panel, 12)
         }
