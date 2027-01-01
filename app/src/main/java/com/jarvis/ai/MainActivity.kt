@@ -49,7 +49,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(22, 30, 22, 22)
-            setBackgroundColor(background)
+            setBackgroundColor(this@MainActivity.background)
         }
 
         val heading = TextView(this).apply {
@@ -75,7 +75,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             textSize = 76f
             setTextColor(cyan)
             gravity = Gravity.CENTER
-            setBackground(rounded(panel, 100))
+            background = rounded(panel, 100)
             setPadding(24, 16, 24, 16)
         }
         val orbHolder = LinearLayout(this).apply { gravity = Gravity.CENTER }
@@ -104,9 +104,9 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             setHintTextColor(Color.LTGRAY)
             setTextColor(white)
             textSize = 15f
-            setSingleLine(true)
+            singleLine = true
             setPadding(14, 12, 14, 12)
-            setBackground(rounded(panel, 12))
+            background = rounded(panel, 12)
         }
         val inputParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT
@@ -138,7 +138,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             textSize = 13f
             setTextColor(white)
             setPadding(14, 14, 14, 14)
-            setBackground(rounded(panel, 12))
+            background = rounded(panel, 12)
         }
         val scroll = ScrollView(this).apply { addView(conversationText) }
         root.addView(scroll, LinearLayout.LayoutParams(
